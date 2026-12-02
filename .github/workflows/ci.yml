@@ -109,7 +109,7 @@ jobs:
     needs: [changes]
     if: needs.changes.outputs.rust == 'true'
     runs-on: ubuntu-latest
-    container: ghcr.io/hrzlgnm/tauri-plugin-mdns-ubuntu-builder:v1@sha256:88e1d39d15ea3e320216656e8750791bf1e2a11a805677ac2e1e987286ed8a20
+    container: ghcr.io/hrzlgnm/tauri-plugin-mdns-ubuntu-builder:v1@sha256:7eb925ff7e7af308b280a89a6424eebc9090446aedcc4eb76b6575f5592cf598
     steps:
       - name: 🔧 Configure Git safe directory
         shell: bash
@@ -135,7 +135,7 @@ jobs:
     needs: [changes]
     if: needs.changes.outputs.rust == 'true'
     runs-on: ubuntu-latest
-    container: ghcr.io/hrzlgnm/tauri-plugin-mdns-ubuntu-builder:v1@sha256:88e1d39d15ea3e320216656e8750791bf1e2a11a805677ac2e1e987286ed8a20
+    container: ghcr.io/hrzlgnm/tauri-plugin-mdns-ubuntu-builder:v1@sha256:7eb925ff7e7af308b280a89a6424eebc9090446aedcc4eb76b6575f5592cf598
     steps:
       - name: 🔧 Configure Git safe directory
         shell: bash
