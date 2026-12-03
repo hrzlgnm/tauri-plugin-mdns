@@ -32,3 +32,6 @@ pnet = "0.35"
 
 [target.'cfg(windows)'.dependencies]
 ipconfig = "0.3"
+
+[lints.cargo]
+unused_dependencies = "deny"
