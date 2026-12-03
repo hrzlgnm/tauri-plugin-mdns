@@ -53,7 +53,7 @@ jobs:
       contents: read
       id-token: write # needed for crates.io trusted publishing (OIDC)
     runs-on: ubuntu-latest
-    container: ghcr.io/hrzlgnm/tauri-plugin-mdns-ubuntu-builder:v1@sha256:7eb925ff7e7af308b280a89a6424eebc9090446aedcc4eb76b6575f5592cf598
+    container: ghcr.io/hrzlgnm/tauri-plugin-mdns-ubuntu-builder:v1@sha256:27566cb23415c53b73916343d97026bb24f41a5a5c878ce810380ab5bc6d3e26
     name: 📦 Publish to crates.io
     steps:
       - name: 🔧 Configure Git safe directory
