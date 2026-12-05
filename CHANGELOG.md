@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.5.2](https://github.com/hrzlgnm/tauri-plugin-mdns/compare/tauri-plugin-mdns-v0.5.1...tauri-plugin-mdns-v0.5.2) (2026-12-05)
+
+
+### Dependencies
+
+* update dependency rollup to v4.69.2 ([#180](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/180)) ([b0a3707](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/b0a3707f73a1411390823f00872270d6ecb08597))
+* update dependency rollup to v4.69.3 ([#183](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/183)) ([6a8147d](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/6a8147d51e0f23f0e97e930e228164144cc55a93))
+* update dependency sccache to v0.21.0 ([#181](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/181)) ([855807a](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/855807ac4366842d5575a473630c8570dee1f438))
+* update hrzlgnm/actions action to v2.16.0 ([#182](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/182)) ([35e30f5](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/35e30f50fe31e1f7e5328b48c7d6043ba9b25f71))
+
+
+### Miscellaneous Chores
+
+* deny unused_dependencies cargo lint ([#178](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/178)) ([67ff8fb](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/67ff8fb7eed58e58dbe19dab271197ee97cbf6e4))
+
 ## [0.5.1](https://github.com/hrzlgnm/tauri-plugin-mdns/compare/tauri-plugin-mdns-v0.5.0...tauri-plugin-mdns-v0.5.1) (2026-12-03)
 
 
