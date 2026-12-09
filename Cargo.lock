@@ -3325,7 +3325,7 @@ dependencies = [
 
 [[package]]
 name = "tauri-plugin-mdns"
-version = "0.5.1"
+version = "0.5.2"
 dependencies = [
  "ipconfig",
  "log",

@@ -1,5 +1,26 @@
 # Changelog
 
+## [0.5.2](https://github.com/hrzlgnm/tauri-plugin-mdns/compare/tauri-plugin-mdns-v0.5.1...tauri-plugin-mdns-v0.5.2) (2026-12-09)
+
+
+### Dependencies
+
+* lock file maintenance ([#189](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/189)) ([82586af](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/82586af4b4dc793f5e51b81f4b1383c961d58067))
+* update dependency rollup to v4.69.2 ([#180](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/180)) ([b0a3707](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/b0a3707f73a1411390823f00872270d6ecb08597))
+* update dependency rollup to v4.69.3 ([#183](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/183)) ([6a8147d](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/6a8147d51e0f23f0e97e930e228164144cc55a93))
+* update dependency rollup to v4.70.0 ([#185](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/185)) ([35e8567](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/35e8567dc975f4764a71069d3d1ee26ab6a27d63))
+* update dependency sccache to v0.21.0 ([#181](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/181)) ([855807a](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/855807ac4366842d5575a473630c8570dee1f438))
+* update googleapis/release-please-action digest to 21a2b05 ([#186](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/186)) ([e0e240a](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/e0e240af580ee26098bf3d42052f63aeb4c384a5))
+* update hrzlgnm/actions action to v2.16.0 ([#182](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/182)) ([35e30f5](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/35e30f50fe31e1f7e5328b48c7d6043ba9b25f71))
+* update rust crate ipconfig to v0.3.5 ([#188](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/188)) ([52d38eb](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/52d38eb9e8ea0dc024abf567f727acf2d10e4178))
+* update rust crate serde to v1.0.230 ([#187](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/187)) ([47c09e7](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/47c09e793d722be3a90f46285ab925df52d4791b))
+* update rust crate serde_json to v1.0.157 ([#184](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/184)) ([58cf4ba](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/58cf4baaae71f185bb4c5d54fe63735851cd0f80))
+
+
+### Miscellaneous Chores
+
+* deny unused_dependencies cargo lint ([#178](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/178)) ([67ff8fb](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/67ff8fb7eed58e58dbe19dab271197ee97cbf6e4))
+
 ## [0.5.1](https://github.com/hrzlgnm/tauri-plugin-mdns/compare/tauri-plugin-mdns-v0.5.0...tauri-plugin-mdns-v0.5.1) (2026-12-03)
 
 
