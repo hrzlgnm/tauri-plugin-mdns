@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.5.3](https://github.com/hrzlgnm/tauri-plugin-mdns/compare/tauri-plugin-mdns-v0.5.2...tauri-plugin-mdns-v0.5.3) (2026-12-12)
+
+
+### Dependencies
+
+* update dependency rollup to v4.70.1 ([#193](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/193)) ([52439d3](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/52439d30cd56eb3a9b0cfdef29369cd5dcd69ae9))
+* update dtolnay/rust-toolchain digest to e3de266 ([#190](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/190)) ([4fe37bf](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/4fe37bf4592fab1b9788b6a9497388b389e14d78))
+* update googleapis/release-please-action digest to 668c1de ([#191](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/191)) ([05d8e6e](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/05d8e6edb9ccb75b18ba62ffbbafbe7072382662))
+* update rust crate tokio to v1.54.2 ([#194](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/194)) ([ba24fbc](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/ba24fbcfbe0755854bdf5fc1e0d9dfa2d93734ca))
+
 ## [0.5.2](https://github.com/hrzlgnm/tauri-plugin-mdns/compare/tauri-plugin-mdns-v0.5.1...tauri-plugin-mdns-v0.5.2) (2026-12-09)
 
 
