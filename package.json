@@ -1,6 +1,6 @@
 {
     "name": "tauri-plugin-mdns-api",
-    "version": "0.5.2",
+    "version": "0.5.3",
     "description": "JavaScript bindings for tauri-plugin-mdns",
     "author": "hrzlgnm",
     "license": "MIT",
