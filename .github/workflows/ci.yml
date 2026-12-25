@@ -39,8 +39,6 @@ jobs:
       rust: ${{ steps.filter.outputs.rust }}
       bindings: ${{ steps.filter.outputs.bindings }}
       apk: ${{ steps.filter.outputs.apk }}
-      docker: ${{ steps.filter.outputs.docker }}
-      branch: ${{ steps.branch.outputs.branch }}
     steps:
       - name: 🔄 Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -76,15 +74,6 @@ jobs:
               - 'permissions/**'
               - '.github/workflows/ci.yml'
               - '.github/workflows/test-android.yml'
-            docker:
-              - '.github/docker/**'
-
-      - name: 🌿 Output branch name
-        id: branch
-        env:
-          HEAD_REF: ${{ github.head_ref || github.ref_name }}
-        run: |
-          echo "branch=$HEAD_REF" >> "$GITHUB_OUTPUT"
 
   fmt:
     name: "📐 fmt"
@@ -112,7 +101,7 @@ jobs:
     needs: [changes]
     if: needs.changes.outputs.rust == 'true'
     runs-on: ubuntu-latest
-    container: ghcr.io/hrzlgnm/tauri-plugin-mdns-ubuntu-builder:v1@sha256:27566cb23415c53b73916343d97026bb24f41a5a5c878ce810380ab5bc6d3e26
+    container: ghcr.io/hrzlgnm/tauri-builder-ubuntu:v1@sha256:cf3cc40a910e44ac0eb6217098a972525fb8b5b197992d19ae2f857d1d8e3af0
     steps:
       - name: 🔧 Configure Git safe directory
         shell: bash
@@ -138,7 +127,7 @@ jobs:
     needs: [changes]
     if: needs.changes.outputs.rust == 'true'
     runs-on: ubuntu-latest
-    container: ghcr.io/hrzlgnm/tauri-plugin-mdns-ubuntu-builder:v1@sha256:27566cb23415c53b73916343d97026bb24f41a5a5c878ce810380ab5bc6d3e26
+    container: ghcr.io/hrzlgnm/tauri-builder-ubuntu:v1@sha256:cf3cc40a910e44ac0eb6217098a972525fb8b5b197992d19ae2f857d1d8e3af0
     steps:
       - name: 🔧 Configure Git safe directory
         shell: bash
@@ -232,20 +221,6 @@ jobs:
       actions: write # needed for sccache's GitHub cache backend
     uses: ./.github/workflows/test-android.yml
 
-  docker:
-    name: "🐳 docker"
-    needs: [changes]
-    # Fork PRs get a read-only token that cannot push to GHCR, so
-    # skip the publish there (CI Status tolerates the skip) and
-    # only build and push from same-repo runs.
-    if: needs.changes.outputs.docker == 'true' && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository)
-    permissions:
-      contents: read # needed to checkout code for docker build
-      packages: write # needed to push to GHCR
-    uses: hrzlgnm/actions/.github/workflows/docker-reusable.yml@c15d4481dfbb0c6954ef5a1d11b0f56e760e96b9 # v2.16.0
-    with:
-      branch: ${{ needs.changes.outputs.branch }}
-
   lockfile-fresh:
     name: "🔒 Lockfile Fresh"
     if: github.event_name == 'pull_request' && startsWith(github.head_ref, 'release-please--')
@@ -285,7 +260,6 @@ jobs:
       - bindings
       - typos
       - lockfile-fresh
-      - docker
       - spdx
     if: always()
     steps:
@@ -305,5 +279,4 @@ jobs:
             android,
             android-apk,
             bindings,
-            lockfile-fresh,
-            docker
+            lockfile-fresh
