@@ -85,7 +85,13 @@ pub struct ResolvedService {
     pub hostname: String,
     pub port: u16,
     pub addresses: Vec<ScopedAddr>,
+    /// The browsed subtype, or `None` when the primary service type was
+    /// browsed, even if the instance has subtypes (see `live_subtypes`).
     pub subtype: Option<String>,
+    /// All subtypes of the instance received so far (e.g.
+    /// `_printer._sub._http._tcp.local.`), lowercased and sorted. The
+    /// instance is resolved again when a subtype is added or removed.
+    pub live_subtypes: BTreeSet<String>,
     pub txt: Vec<TxtRecord>,
     #[serde(with = "serde_with::As::<serde_with::DisplayFromStr>")]
     pub updated_at_micros: u64,
