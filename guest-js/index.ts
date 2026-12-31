@@ -45,7 +45,18 @@ export interface ResolvedService {
     hostname: string;
     port: number;
     addresses: Array<ScopedAddr>;
+    /**
+     * The browsed subtype, or `null` when the primary service type was
+     * browsed, even if the instance has subtypes (see
+     * {@link ResolvedService.live_subtypes}).
+     */
     subtype: string | null;
+    /**
+     * All subtypes of the instance received so far (e.g.
+     * `_printer._sub._http._tcp.local.`), lowercased and sorted. Another
+     * `service-resolved` follows when a subtype is added or removed.
+     */
+    live_subtypes: Array<string>;
     txt: Array<TxtRecord>;
     /** Microseconds since the Unix epoch, as a string. */
     updated_at_micros: string;

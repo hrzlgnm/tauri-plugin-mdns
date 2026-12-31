@@ -8,7 +8,7 @@
 //! one implementation.
 
 use crate::models::*;
-use mdns_sd::{Error, IfKind, ServiceDaemon, ServiceEvent};
+use mdns_sd::{BrowseOptions, Error, IfKind, ServiceDaemon, ServiceEvent};
 #[cfg(not(windows))]
 use pnet::datalink;
 use std::{
@@ -34,13 +34,16 @@ const DAEMON_STATUS_RETRY_DELAY: std::time::Duration = std::time::Duration::from
 const DAEMON_STATUS_RETRY_ATTEMPTS: usize = 100;
 const VERIFY_TIMEOUT: std::time::Duration = std::time::Duration::from_secs(5);
 
+/// Starts browsing with live subtypes enabled, retrying while the
+/// daemon's command channel is full.
 async fn browse_with_retry(
     daemon: &ServiceDaemon,
     service_type: &str,
 ) -> Result<mdns_sd::Receiver<ServiceEvent>, Error> {
+    let options = BrowseOptions::new().with_live_subtypes(true);
     let mut attempts = 0;
     loop {
-        match daemon.browse(service_type) {
+        match daemon.browse_with(service_type, options.clone()) {
             Ok(rx) => return Ok(rx),
             Err(Error::Again) if attempts < BROWSE_RETRY_ATTEMPTS => {
                 attempts += 1;
@@ -197,6 +200,11 @@ fn from_resolved_service(resolved: &mdns_sd::ResolvedService) -> ResolvedService
             .sub_ty_domain
             .as_ref()
             .map(|s| canonicalize_wire_type(s)),
+        live_subtypes: resolved
+            .live_subtypes
+            .iter()
+            .map(|s| canonicalize_wire_type(s))
+            .collect(),
         txt: sorted_txt,
         updated_at_micros: timestamp_micros(),
         dead: false,
@@ -1199,6 +1207,41 @@ mod fullname_tests {
             "_printer._sub._http._tcp.local.",
             "Office.Printer",
             "Office.Printer._http._tcp.local.",
+        );
+    }
+}
+
+#[cfg(test)]
+mod live_subtypes_tests {
+    use super::from_resolved_service;
+
+    #[test]
+    fn test_live_subtypes_are_lowercased_and_sorted() {
+        let mut resolved = mdns_sd::ServiceInfo::new(
+            "_http._tcp.local.",
+            "Office",
+            "host.local.",
+            "192.168.1.1",
+            80,
+            None::<std::collections::HashMap<String, String>>,
+        )
+        .expect("valid service info")
+        .as_resolved_service();
+        resolved.live_subtypes = [
+            "_Scanner._sub._http._tcp.local.".to_string(),
+            "_printer._sub._http._tcp.local.".to_string(),
+        ]
+        .into();
+
+        let service = from_resolved_service(&resolved);
+
+        assert_eq!(service.subtype, None);
+        assert_eq!(
+            service.live_subtypes.into_iter().collect::<Vec<_>>(),
+            [
+                "_printer._sub._http._tcp.local.",
+                "_scanner._sub._http._tcp.local.",
+            ]
         );
     }
 }
