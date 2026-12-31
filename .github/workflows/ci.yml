@@ -49,7 +49,7 @@ jobs:
             subject="$(git log -1 --pretty=%s)"
             if grep -q '^tauri-plugin-mdns-v' <<< "$tags"; then
               is_release=true
-            elif grep -qE '^chore\(main\): release tauri-plugin-mdns [0-9]+\.[0-9]+\.[0-9]+' <<< "$subject"; then
+            elif grep -qE '^chore\(main\): release tauri-plugin-mdns [0-9]+\.[0-9]+\.[0-9]+( \(#[0-9]+\))?$' <<< "$subject"; then
               is_release=true
             fi
           fi
