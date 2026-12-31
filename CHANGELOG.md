@@ -1,5 +1,57 @@
 # Changelog
 
+## [0.6.0](https://github.com/hrzlgnm/tauri-plugin-mdns/compare/tauri-plugin-mdns-v0.5.2...tauri-plugin-mdns-v0.6.0) (2026-12-31)
+
+
+### Features
+
+* expose live_subtypes of resolved services ([#223](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/223)) ([6680711](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/668071155f028dd625bc75e18a6c4f3058370063))
+
+
+### Dependencies
+
+* lock file maintenance ([#198](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/198)) ([8b7f1de](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/8b7f1de2f1765ca24607d7d96d92dab5a600dc8c))
+* lock file maintenance ([#219](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/219)) ([052d934](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/052d934ffabb3116e1b1a4da9f48507d85ac07ba))
+* lock file maintenance ([#224](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/224)) ([6ee972c](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/6ee972c7a05e7114a8f36b295c92bc863e0035e4))
+* update dependency @rollup/plugin-typescript to v12.4.0 ([#197](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/197)) ([23889de](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/23889dee0df34c2c718bf0db8c08a777825023a4))
+* update dependency androidx.core:core-ktx to v1.20.0 ([#203](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/203)) ([89997d6](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/89997d68aa7ba326e24c55e43f73dfa33c18b9d8))
+* update dependency rollup to v4.70.1 ([#193](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/193)) ([52439d3](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/52439d30cd56eb3a9b0cfdef29369cd5dcd69ae9))
+* update dependency rollup to v4.70.2 ([#195](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/195)) ([ce7f3b7](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/ce7f3b7307219805b99e18c208385ea7d5ef19fb))
+* update dependency rollup to v4.71.0 ([#204](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/204)) ([36e62cf](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/36e62cfb4d6337567cd729f1db0095d34e63b74b))
+* update dependency rollup to v4.71.1 ([#206](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/206)) ([925339b](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/925339b54ce3dc841c5b497b32853e3ca398be8f))
+* update dependency rollup to v5 ([#209](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/209)) ([d556b33](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/d556b335edc4c4784a3d05d6c0049d70ce5f012f))
+* update dependency rollup to v5.2.1 ([#215](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/215)) ([54f1be1](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/54f1be14a69c566b255a39c80c4768c78196616c))
+* update dependency sccache to v0.22.0 ([#208](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/208)) ([aa02427](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/aa02427153f8f24fb900108ed64eac8b0560a5c5))
+* update dependency sccache to v0.23.0 ([#213](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/213)) ([0a88e32](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/0a88e3223cea502645a691f8bdcccf1fd960c2ea))
+* update dtolnay/rust-toolchain digest to e3de266 ([#190](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/190)) ([4fe37bf](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/4fe37bf4592fab1b9788b6a9497388b389e14d78))
+* update googleapis/release-please-action digest to 27f1e90 ([#205](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/205)) ([14a63b0](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/14a63b005dd2fce219bdb5923023cf8bdbf582be))
+* update googleapis/release-please-action digest to 551209b ([#199](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/199)) ([d2e42f4](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/d2e42f462ed9414d82f1e75a2e17b8eeb7667945))
+* update googleapis/release-please-action digest to 668c1de ([#191](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/191)) ([05d8e6e](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/05d8e6edb9ccb75b18ba62ffbbafbe7072382662))
+* update hrzlgnm/actions action to v2.17.0 ([#216](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/216)) ([aca99ed](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/aca99edf51d4cc7feea7948b143f132bc337aa56))
+* update rust crate mdns-sd to v0.23.0 ([#200](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/200)) ([3807cd3](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/3807cd3b644b0a4484095c8825ac0d3b19cf1210))
+* update rust crate mdns-sd to v0.23.1 ([#207](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/207)) ([aea3062](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/aea30626d5140a6d4999397c39aa2c1d112e3663))
+* update rust crate serde_json to v1.0.158 ([#221](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/221)) ([a24b03b](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/a24b03b12d63ddd421057a2c0067e60e918b3752))
+* update rust crate thiserror to v2.0.22 ([#211](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/211)) ([7a013ef](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/7a013efbc06701e467da39a65081ddd5d98609f6))
+* update rust crate thiserror to v2.0.24 ([#212](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/212)) ([1922672](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/19226728ca682fb90386b221885824d5739bd3cd))
+* update rust crate thiserror to v2.0.25 ([#218](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/218)) ([85233c7](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/85233c721c418e74799be88d68d55a8fde0320b0))
+* update rust crate thiserror to v2.0.27 ([#220](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/220)) ([c0f2ee3](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/c0f2ee3cca5e42a9751c7e9a448217ded893bfc1))
+* update rust crate thiserror to v2.0.28 ([#222](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/222)) ([1e0adab](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/1e0adab948ebdd7d2f83e95d0667c9eb8d3dd2fc))
+* update rust crate tokio to v1.54.2 ([#194](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/194)) ([ba24fbc](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/ba24fbcfbe0755854bdf5fc1e0d9dfa2d93734ca))
+* update rust crate tokio to v1.55.0 ([#210](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/210)) ([f2592c0](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/f2592c00b2c38cc41ee1840c978cfa88159d9024))
+* update rust crate tokio to v1.55.1 ([#217](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/217)) ([919a0e8](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/919a0e842a6e6d648998908c911ce0267e8c02d8))
+* update tauri monorepo to v2.13.1 ([#196](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/196)) ([0846aa8](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/0846aa8cb5a032f8deb229c145dd848adbe942c6))
+
+
+### Miscellaneous Chores
+
+* **ci:** reuse shared tauri-builder-ubuntu image ([#214](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/214)) ([2f734eb](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/2f734eb5640c23470b1a5e924e6b749cd17a6496))
+
+
+### Continuous Integration
+
+* add PR title check workflow ([#202](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/202)) ([80af870](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/80af8705a9626937055445437df34db8d9d30fc0))
+* key the PR concurrency group on the base commit too ([#201](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/201)) ([f979843](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/f97984362ca37fe93e934912f738e099a3457ba6))
+
 ## [0.5.2](https://github.com/hrzlgnm/tauri-plugin-mdns/compare/tauri-plugin-mdns-v0.5.1...tauri-plugin-mdns-v0.5.2) (2026-12-09)
 
 
