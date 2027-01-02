@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.6.1](https://github.com/hrzlgnm/tauri-plugin-mdns/compare/tauri-plugin-mdns-v0.6.0...tauri-plugin-mdns-v0.6.1) (2027-01-02)
+
+
+### Dependencies
+
+* update rust crate thiserror to v2.0.30 ([#229](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/229)) ([0e38a83](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/0e38a830ad766326825cdd14a0428d5988e4391a))
+* update rust crate thiserror to v2.0.31 ([#230](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/230)) ([5f8ac64](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/5f8ac64cce0203db9745ae177305f779823a53a1))
+* update rust crate thiserror to v2.0.32 ([#231](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/231)) ([ec9883e](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/ec9883e8dba77837e9a1e5c5f6ab16d2b4efef74))
+
+
+### Continuous Integration
+
+* anchor the release title match at its end ([#228](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/228)) ([cb375ac](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/cb375ac1756927ecc37f184757e8a0c97428544c))
+* require the full release title to skip CI ([#227](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/227)) ([b6e16d4](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/b6e16d4e7848a0cd7ba6b9b754e6c225a3290a79))
+* skip CI on release-please merge commits ([#225](https://github.com/hrzlgnm/tauri-plugin-mdns/issues/225)) ([6382cd9](https://github.com/hrzlgnm/tauri-plugin-mdns/commit/6382cd90ca825f3c648bad50f5dfdb54d35bcec6))
+
 ## [0.6.0](https://github.com/hrzlgnm/tauri-plugin-mdns/compare/tauri-plugin-mdns-v0.5.2...tauri-plugin-mdns-v0.6.0) (2026-12-31)
 
 
